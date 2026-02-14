@@ -481,12 +481,12 @@ h3 {
 
 .container .box:nth-child(25)::before,
 .container .box:nth-child(25)::after {
-  background: linear-gradient(315deg, #ffbc00, #ff0058);
+  background: linear-gradient(315deg, #d8b75c3c, #ff0058);
 }
 
 .container .box:nth-child(26)::before,
 .container .box:nth-child(26)::after {
-  background: linear-gradient(315deg, #03a9f4, #ff0058);
+  background: linear-gradient(315deg, #03a8f4a1, #ff0058);
 }
 
 .container .box:nth-child(27)::before,
