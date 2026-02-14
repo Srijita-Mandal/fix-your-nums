@@ -516,7 +516,7 @@ h3 {
 
 .container .box:nth-child(32)::before,
 .container .box:nth-child(32)::after {
-  background: linear-gradient(315deg, #ffbc00, #ff0058);
+  background: linear-gradient(315deg, #82661a96, #ff0058);
 }
 
 .container .box:nth-child(33)::before,
@@ -526,12 +526,12 @@ h3 {
 
 .container .box:nth-child(34)::before,
 .container .box:nth-child(34)::after {
-  background: linear-gradient(315deg, #4dff03, #00d0ff);
+  background: linear-gradient(315deg, #7ce251db, #00d0ff);
 }
 
 .container .box:nth-child(35)::before,
 .container .box:nth-child(35)::after {
-  background: linear-gradient(315deg, #2b3427, #0a596a);
+  background: linear-gradient(315deg, #2b3427, #1dd93a);
 }
 
 .container .box:nth-child(36)::before,
@@ -550,7 +550,7 @@ h3 {
 
 .container .box:nth-child(39)::before,
 .container .box:nth-child(39)::after {
-  background: linear-gradient(315deg, #03a9f4, #ff0058);
+  background: linear-gradient(315deg, #03a8f4b7, #ff0058);
 }
 
 .container .box:nth-child(40)::before,
@@ -575,7 +575,7 @@ h3 {
 
 .container .box:nth-child(44)::before,
 .container .box:nth-child(44)::after {
-  background: linear-gradient(315deg, #ffbc00, #ff0058);
+  background: linear-gradient(315deg, #ffbc00, #ff0059a0);
 }
 
 .container .box:nth-child(45)::before,
@@ -600,7 +600,7 @@ h3 {
 
 .container .box:nth-child(49)::before,
 .container .box:nth-child(49)::after {
-  background: linear-gradient(315deg, #a3ac9f, #00d0ff);
+  background: linear-gradient(315deg, #a3ac9fce, #00d0ff);
 }
 
 .container .box:nth-child(50)::before,
@@ -626,7 +626,7 @@ h3 {
 
 .container .box:nth-child(54)::before,
 .container .box:nth-child(54)::after {
-  background: linear-gradient(315deg, #ebb7cd, #1900ff);
+  background: linear-gradient(315deg, #ebb7cdb1, #1900ff);
 }
 
 .container .box:nth-child(55)::before,
